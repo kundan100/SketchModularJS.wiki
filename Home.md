@@ -1,4 +1,6 @@
 Welcome to the SketchModularJS wiki!
 
-TODO:
-
+ToDo:
+# Minification implementation
+# Copy to distribution folder implementation
+# Templating engine implementation
