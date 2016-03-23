@@ -8,7 +8,8 @@ To provide a bare bone of JavaScript based tech stack.
 ***
 
 ## ### Genesis of this project, step-wise below:
-Environment configuration and installations:
+
+### Environment configuration and installations
 1. **package.json**
     1. project meta data
     2. Dev dependencies
@@ -17,10 +18,12 @@ Environment configuration and installations:
     1. Dependency: ConfigPaths, respective task's js
     2. Load tasks
     3. Register tasks
-2. **Grunt Tasks**
+3. **Grunt Tasks**
     1. Configure task
     2. load  npm
 
+
+### Code Flow
 1. **src\index.html**
     1. meta info in head, and markup in body
     2. script to load "require.js" and on completion, call to "js\Main.js"
@@ -37,5 +40,13 @@ Environment configuration and installations:
     1. setting paths for app & requireJS
 6. **src\config\App.js**
     1. Dependency: Callbacks, Modules...
+
+
+
+### Test-case flow
+1. **todo**
+    1. todo
+
+
 
 
